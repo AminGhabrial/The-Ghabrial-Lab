@@ -42,8 +42,8 @@ The site has no build step, so Cloudflare only needs to serve the `public/` fold
 ## Edit the site
 
 - Open `public/index.html` in any text editor, change the text, save, commit and push. The site updates after the pipeline runs.
-- Spots marked "To fill in" (yellow boxes) need your input: alumni and PI photo. To add a lab member, copy one `<div class="member">` line.
-- To add a photo, put it at `public/img/amin.jpg` and replace the `<div class="photo">...</div>` block with `<img class="photo" src="img/amin.jpg" alt="Amin Ghabrial">`.
+- Spots marked "To fill in" (yellow boxes) need your input. To add a lab member, copy one `<div class="member">` line.
+- To change the PI photo, replace `public/img/amin.jpg` with a new file of the same name.
 - To add a paper, copy one `<li>...</li>` line in the Publications section and edit it.
 - To preview locally, open `public/index.html` in a browser.
 

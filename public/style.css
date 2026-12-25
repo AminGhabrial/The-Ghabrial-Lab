@@ -102,3 +102,4 @@ footer{padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid 
 ul.alumni{padding-left:1.1em;max-width:70ch}
 ul.alumni li{margin-bottom:6px}
 .hero img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:3px;background:#fff}
+img.photo{display:block;width:100%;height:auto;aspect-ratio:auto;padding:0;border:0;border-radius:4px;object-fit:cover}
