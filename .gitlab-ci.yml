@@ -1,0 +1,12 @@
+# Publishes the files in public/ with GitLab Pages.
+# No build step: the site is plain HTML and CSS.
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - echo "Publishing public/"
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
