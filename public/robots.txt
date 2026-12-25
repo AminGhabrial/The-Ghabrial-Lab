@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-ghabrial-lab.amin-ghabrial.workers.dev/sitemap.xml
